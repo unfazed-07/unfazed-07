@@ -51,8 +51,6 @@ I'm proficient in **Python, SQL, Pandas, Streamlit**, and have hands-on experien
 
 - 📊 **Academic Insight Dashboard** — A multi-page **Streamlit + SQLite + Pandas + Matplotlib** analytics dashboard for student academic performance. Features CGPA/SGPA calculation using credit-weighted grade points, batch-level and individual student insights, and an AI-narrative layer powered by the **Gemini API** *(in progress)*.
 
-- 🔢 **DSA Practice Repository** — Daily problem-solving in **Python / C++** covering arrays, linked lists, sliding window, two-pointer, Kadane's algorithm, and more. Practised on **GeeksforGeeks** with deliberate spaced repetition.
-
 ---
 
 ### 📜 Certifications & Courses
@@ -88,6 +86,18 @@ I'm proficient in **Python, SQL, Pandas, Streamlit**, and have hands-on experien
 
 ---
 
+### 🧩 GeeksforGeeks Stats
+
+![GFG Stats](https://geeks-for-geeks-stats-api-and-github-profile.vercel.app/?userName=unfazed007)
+
+---
+
+### 🏅 Kaggle
+
+[![Kaggle](https://road-to-kaggle-grandmaster.vercel.app/api/simple/unfazed007)](https://www.kaggle.com/unfazed007)
+
+---
+
 ### 👁 Profile Views
 
 [![Profile Views](https://komarev.com/ghpvc/?username=unfazed-07&label=Profile%20views&color=6C63FF&style=flat)](https://github.com/unfazed-07)
@@ -98,8 +108,6 @@ I'm proficient in **Python, SQL, Pandas, Streamlit**, and have hands-on experien
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/unfazed-07)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/divyansh-sharma-5546b3223/)
-[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-0F9D58?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/profile/unfazed007)
-[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/unfazed007)
 
 ---
 
