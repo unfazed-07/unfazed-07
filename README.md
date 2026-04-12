@@ -89,7 +89,7 @@ I'm proficient in **Python, SQL, Pandas, Streamlit**, and have hands-on experien
 
 ### 🧩 GeeksforGeeks Stats
 
-![GFG Stats](https://geeksforgeeks-readme-stats.vercel.app/api?username=unfazed007)
+![GFG Stats](https://gfg-stats-card.vercel.app/api?username=unfazed007)
 
 ---
 
