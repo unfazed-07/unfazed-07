@@ -75,7 +75,8 @@ I'm proficient in **Python, SQL, Pandas, Streamlit**, and have hands-on experien
 
 ### 📊 GitHub Stats
 
-![Divyansh's GitHub Stats](https://github-readme-stats.vercel.app/api?username=unfazed-07&show_icons=true&theme=tokyonight&hide_border=true)
+![Divyansh's GitHub Stats](https://github-readme-stats.vercel.app/api?username=unfazed-07&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true)
+
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=unfazed-07&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
