@@ -89,13 +89,13 @@ I'm proficient in **Python, SQL, Pandas, Streamlit**, and have hands-on experien
 
 ### 🧩 GeeksforGeeks Stats
 
-![GFG Stats](https://geeks-for-geeks-stats-api-and-github-profile.vercel.app/?userName=unfazed007)
+![GFG Stats](https://geeksforgeeks-readme-stats.vercel.app/api?username=unfazed007)
 
 ---
 
 ### 🏅 Kaggle
 
-[![Kaggle](https://road-to-kaggle-grandmaster.vercel.app/api/simple/unfazed007)](https://www.kaggle.com/unfazed007)
+[![Kaggle](https://img.shields.io/badge/Kaggle-Contributor-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/unfazed007)
 
 ---
 
