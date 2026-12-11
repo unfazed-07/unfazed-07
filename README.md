@@ -50,7 +50,7 @@ I'm a third-year B.Tech Computer Science student at Lovely Professional Universi
 
 <div align="center">
 
-![Combined coding activity heatmap](https://raw.githubusercontent.com/unfazed-07/unfazed-07/output/combined-coding.svg)
+![Combined coding activity heatmap](https://raw.githubusercontent.com/unfazed-07/unfazed-07/output/combined-coding-v2.svg)
 
 </div>
 
