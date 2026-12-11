@@ -230,7 +230,7 @@ def main():
     today = datetime.now(IST).date()
     svg = render(profiles, today)
     os.makedirs("dist", exist_ok=True)
-    with open("dist/combined-coding.svg", "w", encoding="utf-8") as output:
+    with open("dist/combined-coding-v2.svg", "w", encoding="utf-8") as output:
         output.write(svg)
 
 
