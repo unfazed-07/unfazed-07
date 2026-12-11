@@ -44,9 +44,16 @@ def fetch_platform(item):
             continue
         if count:
             daily[day] = count
+    # TUF and GFG also expose their own adjacent level names. Group those
+    # into the nearest common band so the combined breakdown reconciles.
+    level_groups = {
+        "easy": ("easy", "basic", "school", "fundamental"),
+        "medium": ("medium", "core"),
+        "hard": ("hard", "pro"),
+    }
     solved = {
-        key: max(0, int(difficulty.get(key, 0) or 0))
-        for key in ("easy", "medium", "hard")
+        key: sum(max(0, int(difficulty.get(source, 0) or 0)) for source in aliases)
+        for key, aliases in level_groups.items()
     }
     return {
         "name": name,
@@ -201,7 +208,7 @@ def render(profiles, today):
 
     parts.append(
         '<text x="30" y="378" class="muted small">'
-        'Combined difficulty totals count each platform separately; duplicate problems across sites may be counted more than once.'
+        'Difficulty bands group TUF Basic/Core/Pro and GFG School/Basic into the nearest Easy/Medium/Hard level. Solves count once per platform.'
         '</text>'
     )
     return svg_frame("".join(parts))
