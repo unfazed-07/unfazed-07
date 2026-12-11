@@ -46,7 +46,15 @@ I'm a third-year B.Tech Computer Science student at Lovely Professional Universi
 
 </div>
 
-## 🧩 Problem-solving profiles
+## 🧩 Coding profiles
+
+<div align="center">
+
+![Combined coding activity heatmap](https://raw.githubusercontent.com/unfazed-07/unfazed-07/output/combined-coding.svg)
+
+</div>
+
+The combined totals include TUF, LeetCode, and GeeksforGeeks. A problem solved on more than one platform is counted once per platform.
 
 <div align="center">
 
