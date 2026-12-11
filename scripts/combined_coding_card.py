@@ -80,7 +80,7 @@ def streaks(days, today):
     return current, best
 
 
-def svg_frame(inner, height=388):
+def svg_frame(inner, height=414):
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="{height}" viewBox="0 0 1180 {height}">
 <defs>
   <linearGradient id="accent" x1="0" x2="1"><stop stop-color="#6C63FF"/><stop offset="1" stop-color="#00C9FF"/></linearGradient>
@@ -121,9 +121,12 @@ def render(profiles, today):
         '<text x="30" y="66" class="muted">TUF · LeetCode · GeeksforGeeks</text>',
         '<text x="30" y="103" class="muted">SOLVED ACROSS PLATFORMS</text>',
         f'<text x="30" y="148" class="big">{total_solved:,}</text>',
-        '<text x="30" y="170" class="muted">platform-reported solves</text>',
+        '<text x="30" y="170" class="muted">profile-reported solves</text>',
     ]
 
+    classified = sum(totals.values())
+    unclassified = max(0, total_solved - classified)
+    parts.append(f'<text x="30" y="190" class="muted small">Difficulty breakdown · {classified:,} reported</text>')
     max_count = max(totals.values()) or 1
     for index, key in enumerate(("easy", "medium", "hard")):
         y = 207 + index * 38
@@ -135,6 +138,11 @@ def render(profiles, today):
             f'<rect x="30" y="{y+8}" width="255" height="6" rx="3" fill="#292e42"/>'
             f'<rect x="30" y="{y+8}" width="{width:.1f}" height="6" rx="3" fill="{color}"/>'
         )
+
+    parts += [
+        f'<text x="30" y="313" class="muted small">Other / unreported</text>',
+        f'<text x="285" y="313" text-anchor="end" class="label">{unclassified:,}</text>',
+    ]
 
     # 52-week heatmap, Sunday-first, with per-platform counts in each cell tooltip.
     start = today - timedelta(days=(today.weekday() + 1) % 7 + 51 * 7)
@@ -193,22 +201,22 @@ def render(profiles, today):
         '<text x="850" y="293" class="muted">current streak</text>',
         f'<text x="1000" y="273" class="label">{best:,}</text>',
         '<text x="1000" y="293" class="muted">best streak</text>',
-        '<path d="M30 315H1150" stroke="#2b3042"/>',
-        '<text x="30" y="341" class="muted">SOLVED BY PROFILE</text>',
+        '<path d="M30 330H1150" stroke="#2b3042"/>',
+        '<text x="30" y="356" class="muted">SOLVED BY PROFILE</text>',
     ]
 
     chip_xs = [350, 615, 880]
     for profile, x in zip(profiles, chip_xs):
         label = escape(profile["name"])
         parts += [
-            f'<rect x="{x}" y="324" width="245" height="38" rx="10" fill="#191e2b" stroke="#30384c"/>',
-            f'<text x="{x+13}" y="348" class="label">{label}</text>',
-            f'<text x="{x+232}" y="348" text-anchor="end" class="label">{profile["total"]:,}</text>',
+            f'<rect x="{x}" y="339" width="245" height="38 rx="10" fill="#191e2b" stroke="#30384c"/>',
+            f'<text x="{x+13}" y="363" class="label">{label}</text>',
+            f'<text x="{x+232}" y="363" text-anchor="end" class="label">{profile["total"]:,}</text>',
         ]
 
     parts.append(
-        '<text x="30" y="378" class="muted small">'
-        'Difficulty bands group TUF Basic/Core/Pro and GFG School/Basic into the nearest Easy/Medium/Hard level. Solves count once per platform.'
+        '<text x="30" y="402" class="muted small">'
+        'Difficulty bands group TUF Basic/Core/Pro and GFG School/Basic where reported; other solves are shown as unclassified.'
         '</text>'
     )
     return svg_frame("".join(parts))
