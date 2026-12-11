@@ -1,117 +1,96 @@
-![Header](https://capsule-render.vercel.app/api?type=waving&color=6C63FF&height=160&section=header&text=Hey%20There%20%F0%9F%91%8B%20I'm%20Divyansh&fontSize=32&fontColor=ffffff)
+<div align="center">
 
-## 👋 Hi, I'm Divyansh Sharma
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,100:00C9FF&height=210&section=header&text=Divyansh%20Sharma&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Aspiring%20Azure%20Data%20Engineer&descAlignY=58)
 
-🎓 B.Tech CS (Data Science & ML) @ LPU | 📊 Data Science Enthusiast | 🌍 India &nbsp;→&nbsp; 🇩🇪 Germany (someday)
+[![Typing intro](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=900&color=6C63FF&center=true&vCenter=true&width=640&lines=Third-year+B.Tech+CSE+%40+LPU;Python+%7C+Java+%7C+SQL+%7C+FastAPI;Building+on+Azure;Getting+better+at+DSA%2C+one+problem+at+a+time)](https://github.com/unfazed-07)
 
----
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/divyansh-sharma-5546b3223/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/unfazed-07/)
+[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/unfazed007)
+![Profile views](https://komarev.com/ghpvc/?username=unfazed-07&label=Profile%20views&color=6C63FF&style=for-the-badge)
 
-### 🚀 About Me
+</div>
 
-I'm a **B.Tech Computer Science student** specializing in **Data Science & Machine Learning** at **Lovely Professional University (LPU)**, part of the **byteXL** program.
+## 👋 About me
 
-Passionate about **data analysis, visualization, and building real data products**, I love turning raw numbers into meaningful insights through clean, interactive dashboards. Currently on a **#1000DaysOfLearning** journey — documenting every step publicly on LinkedIn.
+```python
+class Divyansh:
+    education = "B.Tech CSE, Lovely Professional University (byteXL, Generative AI)"
+    target    = "Azure Data Engineering"
+    focus     = "Getting better at DSA"
+    learning  = ["PySpark", "Azure Data Factory", "Databricks", "German 🇩🇪"]
+    journey   = "#1000DaysOfLearning"
+```
 
-I'm proficient in **Python, SQL, Pandas, Streamlit**, and have hands-on experience building **analytics dashboards with SQLite**. I also practise **DSA daily** and am quietly learning **German** on the side 🇩🇪.
+## 🧰 Tech stack
 
----
+<div align="center">
 
-### 🧠 My Skills
-
-#### 💻 Programming Languages
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-#### 📊 Data Science & Visualization
+![Languages and tools](https://skillicons.dev/icons?i=python,java,c,cpp,fastapi,postgres,azure,git,github,vscode&perline=10)
 
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-
-#### 🗄️ Databases
-
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-
-#### 🛠️ Tools & Platforms
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-0F9D58?style=for-the-badge&logo=geeksforgeeks&logoColor=white)
-![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)
 
----
+</div>
 
-### 💼 Projects
+## 🏆 Microsoft certifications
 
-- 📊 **Academic Insight Dashboard** — A multi-page **Streamlit + SQLite + Pandas + Matplotlib** analytics dashboard for student academic performance. Features CGPA/SGPA calculation using credit-weighted grade points, batch-level and individual student insights, and an AI-narrative layer powered by the **Gemini API** *(in progress)*.
+<div align="center">
 
----
+![AZ-900 Azure Fundamentals](https://img.shields.io/badge/AZ--900%20Azure%20Fundamentals-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![AI-900 Azure AI Fundamentals](https://img.shields.io/badge/AI--900%20Azure%20AI%20Fundamentals-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Azure AI Apps and Agents Developer Associate](https://img.shields.io/badge/Azure%20AI%20Apps%20and%20Agents%20Developer%20Associate-005A9E?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Fabric Data Engineer Associate](https://img.shields.io/badge/Fabric%20Data%20Engineer%20Associate-117865?style=for-the-badge&logo=microsoft&logoColor=white)
 
-### 📜 Certifications & Courses
+</div>
 
-- 🎓 **Applied Data Science with Python** — University of Michigan (Coursera, In Progress)
-- 🐍 **Python for Everybody Specialization** — University of Michigan (Coursera)
-- 🐍 **Python 3 Specialization** — University of Michigan (Coursera)
-- 🗃️ **Learn SQL Basics for Data Science** — UC Davis (Coursera)
+## 🚀 Projects
 
----
+| Project | What it does | Built with |
+|---|---|---|
+| **Resume X** | Resume tool, co-built with teammates at an overnight event | Azure Document Intelligence, Grok API, Streamlit |
+| **Academic Insight Dashboard** | Student performance analytics with CGPA/SGPA calculation | Streamlit, SQLite, Pandas, Matplotlib, Gemini API |
+| **Learning Log Pipeline** | Syncs daily learning logs from Notion to GitHub | Notion, GitHub Actions |
 
-### 🎯 Areas of Interest
+## 🧠 DSA topics I practise
 
-- Data Science & Analytics
-- Data Visualization & Storytelling
-- Machine Learning (actively building towards)
-- DSA & Problem Solving
-- Developer Personal Branding & Open Learning
-- German Language & EU Tech Ecosystem 🇩🇪
+| Patterns | Core techniques and structures |
+|---|---|
+| Greedy · Two pointers · Prefix sum · Sliding window | Binary search · Merge sort · Linked lists · Kadane's algorithm |
 
----
+## 🧩 Problem solving
 
-### 📊 GitHub Stats
+<div align="center">
 
-![Divyansh's GitHub Stats](https://github-readme-stats-salesp07.vercel.app/api?username=unfazed-07&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
+[![LeetCode stats](https://raw.githubusercontent.com/unfazed-07/unfazed-07/output/leetcode.svg)](https://leetcode.com/u/unfazed-07/)
 
-![Top Languages](https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=unfazed-07&layout=compact&theme=tokyonight&hide_border=true)
+![GeeksforGeeks stats](https://gfg-stats-card.vercel.app/api?username=unfazed007)
 
----
+</div>
 
-### 🔥 Contribution Streak
+## 📊 GitHub activity
 
-![GitHub Streak](https://streak-stats.demolab.com?user=unfazed-07&theme=tokyonight&hide_border=true)
+<div align="center">
 
----
+![GitHub stats](https://github-readme-stats-salesp07.vercel.app/api?username=unfazed-07&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
+![Top languages](https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=unfazed-07&layout=compact&theme=tokyonight&hide_border=true)
 
-### 🧩 GeeksforGeeks Stats
+![Streak](https://streak-stats.demolab.com?user=unfazed-07&theme=tokyonight&hide_border=true)
 
-![GFG Stats](https://gfg-stats-card.vercel.app/api?username=unfazed007)
+![Contribution snake](https://raw.githubusercontent.com/unfazed-07/unfazed-07/output/snake.svg)
 
----
+</div>
 
-### 🏅 Kaggle
+## 📚 Courses
 
-[![Kaggle](https://img.shields.io/badge/Kaggle-Contributor-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/unfazed007)
+- Applied Data Science with Python, University of Michigan
+- Python for Everybody and Python 3 Programming, University of Michigan
+- Learn SQL Basics for Data Science, UC Davis
 
----
-
-### 👁 Profile Views
-
-[![Profile Views](https://komarev.com/ghpvc/?username=unfazed-07&label=Profile%20views&color=6C63FF&style=flat)](https://github.com/unfazed-07)
-
----
-
-### 🔗 Connect with Me
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/unfazed-07)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/divyansh-sharma-5546b3223/)
-
----
-
-💻 Always open to collaborating on exciting **Data Science, ML, or Analytics projects**. Let's build something meaningful together!
-
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=6C63FF&height=100&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,100:00C9FF&height=120&section=footer)
