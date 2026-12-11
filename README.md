@@ -46,6 +46,32 @@ I'm a third-year B.Tech Computer Science student at Lovely Professional Universi
 
 </div>
 
+## 🧩 Problem-solving profiles
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center">
+<a href="https://takeuforward.org/profile/unfazed_07">
+<img src="https://raw.githubusercontent.com/unfazed-07/unfazed-07/output/tuf.svg" alt="takeUforward stats" />
+</a>
+</td>
+<td align="center">
+<a href="https://leetcode.com/u/unfazed-07/">
+<img src="https://raw.githubusercontent.com/unfazed-07/unfazed-07/output/leetcode.svg" alt="LeetCode stats" />
+</a>
+</td>
+<td align="center">
+<a href="https://www.geeksforgeeks.org/user/unfazed007/">
+<img src="https://gfg-stats-card.vercel.app/api?username=unfazed007" alt="GeeksforGeeks stats" />
+</a>
+</td>
+</tr>
+</table>
+
+</div>
+
 ## 📊 GitHub activity
 
 <div align="center">
