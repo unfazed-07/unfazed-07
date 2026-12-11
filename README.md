@@ -64,7 +64,7 @@ I'm a third-year B.Tech Computer Science student at Lovely Professional Universi
 </td>
 <td align="center">
 <a href="https://www.geeksforgeeks.org/user/unfazed007/">
-<img src="https://gfg-stats-card.vercel.app/api?username=unfazed007" alt="GeeksforGeeks stats" />
+<img src="https://gfgstatscard.vercel.app/unfazed007" alt="GeeksforGeeks stats" />
 </a>
 </td>
 </tr>
