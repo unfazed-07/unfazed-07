@@ -209,7 +209,7 @@ def render(profiles, today):
     for profile, x in zip(profiles, chip_xs):
         label = escape(profile["name"])
         parts += [
-            f'<rect x="{x}" y="339" width="245" height="38 rx="10" fill="#191e2b" stroke="#30384c"/>',
+            f'<rect x="{x}" y="339" width="245" height="38" rx="10" fill="#191e2b" stroke="#30384c"/>',
             f'<text x="{x+13}" y="363" class="label">{label}</text>',
             f'<text x="{x+232}" y="363" text-anchor="end" class="label">{profile["total"]:,}</text>',
         ]
