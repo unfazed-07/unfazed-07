@@ -54,7 +54,7 @@ I'm a third-year B.Tech Computer Science student at Lovely Professional Universi
 
 </div>
 
-The combined totals include TUF, LeetCode, and GeeksforGeeks. A problem solved on more than one platform is counted once per platform.
+The combined totals include TUF, LeetCode, and GeeksforGeeks. Difficulty breakdowns use each platform's reported levels; any solves without a difficulty label are shown as unclassified. A problem solved on more than one platform is counted once per platform.
 
 <div align="center">
 
