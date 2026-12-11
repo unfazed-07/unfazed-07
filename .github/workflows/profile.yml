@@ -22,6 +22,13 @@ jobs:
           github_user_name: ${{ github.repository_owner }}
           outputs: dist/snake.svg?palette=github-dark
 
+      - name: Combined coding profiles card
+        env:
+          LEETCODE_USERNAME: "unfazed-07"
+          GFG_USERNAME: "unfazed007"
+          TUF_USERNAME: "unfazed_07"
+        run: python scripts/combined_coding_card.py
+
       - name: LeetCode card
         env:
           LEETCODE_USERNAME: "unfazed-07"
