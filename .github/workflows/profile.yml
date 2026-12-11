@@ -2,7 +2,7 @@ name: Update profile graphics
 
 on:
   schedule:
-    - cron: "0 */6 * * *"   # every 6 hours
+    - cron: "17 * * * *"   # every hour
   workflow_dispatch:
   push:
     branches: [main]
@@ -26,6 +26,11 @@ jobs:
         env:
           LEETCODE_USERNAME: "unfazed-07"
         run: python scripts/leetcode_card.py
+
+      - name: TakeUforward card
+        env:
+          TUF_USERNAME: "unfazed_07"
+        run: python scripts/tuf_card.py
 
       - name: Publish to the output branch
         uses: crazy-max/ghaction-github-pages@v4

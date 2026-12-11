@@ -91,14 +91,7 @@ def render(user, data, today):
                    f'<rect x="110" y="{y}" width="560" height="10" rx="5" fill="#292e42"/>'
                    f'<rect x="110" y="{y}" width="{width:.1f}" height="10" rx="5" fill="{color}" class="bar"/>'
                    f'<text x="790" y="{y + 9}" text-anchor="end" class="m">{solved[name]} / {total[name]}</text>')
-    # 52-week heatmap, one column per week starting Sunday
-    start = today - timedelta((today.weekday() + 1) % 7 + 51 * 7)
-    out.append('<text x="30" y="272" class="m">Last 52 weeks</text>')
-    for i in range((today - start).days + 1):
-        n = days.get(start + timedelta(i), 0)
-        color = "#292e42" if not n else "#4b45a8" if n < 3 else "#6C63FF" if n < 6 else "#a9a4ff"
-        out.append(f'<rect x="{30 + i // 7 * 14.65:.1f}" y="{284 + i % 7 * 13}" width="11" height="10" rx="2" fill="{color}"/>')
-    return frame("".join(out), 390)
+    return frame("".join(out), 260)
 
 
 def main():

@@ -50,14 +50,6 @@ class Divyansh:
 
 </div>
 
-## 🚀 Projects
-
-| Project | What it does | Built with |
-|---|---|---|
-| **Resume X** | Resume tool, co-built with teammates at an overnight event | Azure Document Intelligence, Grok API, Streamlit |
-| **Academic Insight Dashboard** | Student performance analytics with CGPA/SGPA calculation | Streamlit, SQLite, Pandas, Matplotlib, Gemini API |
-| **Learning Log Pipeline** | Syncs daily learning logs from Notion to GitHub | Notion, GitHub Actions |
-
 ## 🧠 DSA topics I practise
 
 | Patterns | Core techniques and structures |
@@ -67,6 +59,8 @@ class Divyansh:
 ## 🧩 Problem solving
 
 <div align="center">
+
+[![takeUforward stats](https://raw.githubusercontent.com/unfazed-07/unfazed-07/output/tuf.svg)](https://takeuforward.org/profile/unfazed_07)
 
 [![LeetCode stats](https://raw.githubusercontent.com/unfazed-07/unfazed-07/output/leetcode.svg)](https://leetcode.com/u/unfazed-07/)
 
