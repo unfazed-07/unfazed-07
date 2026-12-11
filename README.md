@@ -28,6 +28,7 @@ class Divyansh:
 
 ![Languages and tools](https://skillicons.dev/icons?i=python,java,c,cpp,fastapi,postgres,azure,git,github,vscode&perline=10)
 
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
@@ -45,8 +46,7 @@ class Divyansh:
 
 ![AZ-900 Azure Fundamentals](https://img.shields.io/badge/AZ--900%20Azure%20Fundamentals-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![AI-900 Azure AI Fundamentals](https://img.shields.io/badge/AI--900%20Azure%20AI%20Fundamentals-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Azure AI Apps and Agents Developer Associate](https://img.shields.io/badge/Azure%20AI%20Apps%20and%20Agents%20Developer%20Associate-005A9E?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Fabric Data Engineer Associate](https://img.shields.io/badge/Fabric%20Data%20Engineer%20Associate-117865?style=for-the-badge&logo=microsoft&logoColor=white)
+![DP-900 Azure Data Fundamentals](https://img.shields.io/badge/DP--900%20Azure%20Data%20Fundamentals-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 
 </div>
 
