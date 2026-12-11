@@ -2,10 +2,9 @@
 
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,100:00C9FF&height=210&section=header&text=Divyansh%20Sharma&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Aspiring%20Azure%20Data%20Engineer&descAlignY=58)
 
-[![Typing intro](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=900&color=6C63FF&center=true&vCenter=true&width=640&lines=Third-year+B.Tech+CSE+%40+LPU;Python+%7C+Java+%7C+SQL+%7C+FastAPI;Building+on+Azure;Getting+better+at+DSA%2C+one+problem+at+a+time)](https://github.com/unfazed-07)
+[![Typing intro](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=900&color=6C63FF&center=true&vCenter=true&width=640&lines=Third-year+B.Tech+CSE+%40+LPU;Python+%7C+Java+%7C+SQL+%7C+FastAPI;Building+on+Azure;Exploring+data+engineering+and+analytics)](https://github.com/unfazed-07)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/divyansh-sharma-5546b3223/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/unfazed-07/)
 [![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/unfazed007)
 ![Profile views](https://komarev.com/ghpvc/?username=unfazed-07&label=Profile%20views&color=6C63FF&style=for-the-badge)
 
@@ -13,14 +12,12 @@
 
 ## 👋 About me
 
-```python
-class Divyansh:
-    education = "B.Tech CSE, Lovely Professional University (byteXL, Generative AI)"
-    target    = "Azure Data Engineering"
-    focus     = "Getting better at DSA"
-    learning  = ["PySpark", "Azure Data Factory", "Databricks", "German 🇩🇪"]
-    journey   = "#1000DaysOfLearning"
-```
+I'm a third-year B.Tech Computer Science student at Lovely Professional University, building my skills in data engineering and analytics. I enjoy working with Python, SQL, and cloud tools, and I'm currently learning more about the Azure data platform.
+
+- 🎓 B.Tech CSE at Lovely Professional University
+- ☁️ Exploring Azure data engineering
+- 📚 Learning PySpark, Azure Data Factory, and Databricks
+- 🇩🇪 Studying German
 
 ## 🧰 Tech stack
 
@@ -28,7 +25,6 @@ class Divyansh:
 
 ![Languages and tools](https://skillicons.dev/icons?i=python,java,c,cpp,fastapi,postgres,azure,git,github,vscode&perline=10)
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
@@ -47,24 +43,6 @@ class Divyansh:
 ![AZ-900 Azure Fundamentals](https://img.shields.io/badge/AZ--900%20Azure%20Fundamentals-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![AI-900 Azure AI Fundamentals](https://img.shields.io/badge/AI--900%20Azure%20AI%20Fundamentals-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![DP-900 Azure Data Fundamentals](https://img.shields.io/badge/DP--900%20Azure%20Data%20Fundamentals-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-
-</div>
-
-## 🧠 DSA topics I practise
-
-| Patterns | Core techniques and structures |
-|---|---|
-| Greedy · Two pointers · Prefix sum · Sliding window | Binary search · Merge sort · Linked lists · Kadane's algorithm |
-
-## 🧩 Problem solving
-
-<div align="center">
-
-[![takeUforward stats](https://raw.githubusercontent.com/unfazed-07/unfazed-07/output/tuf.svg)](https://takeuforward.org/profile/unfazed_07)
-
-[![LeetCode stats](https://raw.githubusercontent.com/unfazed-07/unfazed-07/output/leetcode.svg)](https://leetcode.com/u/unfazed-07/)
-
-![GeeksforGeeks stats](https://gfg-stats-card.vercel.app/api?username=unfazed007)
 
 </div>
 
@@ -87,4 +65,8 @@ class Divyansh:
 - Python for Everybody and Python 3 Programming, University of Michigan
 - Learn SQL Basics for Data Science, UC Davis
 
+<div align="center">
+
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,100:00C9FF&height=120&section=footer)
+
+</div>
