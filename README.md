@@ -6,7 +6,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/divyansh-sharma-5546b3223/)
 [![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/unfazed007)
-![Profile views](https://komarev.com/ghpvc/?username=unfazed-07&label=Profile%20views&color=6C63FF&style=for-the-badge)
+![Profile views](https://komarev.com/ghpvc/?username=unfazed-07-readme-dec2026&label=Profile%20views&color=6C63FF&style=for-the-badge)
 
 </div>
 
