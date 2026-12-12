@@ -6,6 +6,8 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/divyansh-sharma-5546b3223/)
 [![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/unfazed007)
+[![TakeUforward](https://img.shields.io/badge/TakeUforward-E8590C?style=for-the-badge&logoColor=white)](https://takeuforward.org/profile/unfazed_07)
+[![byteXL](https://img.shields.io/badge/byteXL-1E88E5?style=for-the-badge&logoColor=white)](https://app.bytexl.ai/@divyansh_sharma_2007)
 
 </div>
 
