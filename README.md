@@ -1,35 +1,49 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,100:00C9FF&height=210&section=header&text=Divyansh%20Sharma&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Aspiring%20Azure%20Data%20Engineer&descAlignY=58)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,100:00C9FF&height=210&section=header&text=Divyansh%20Sharma&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Aspiring%20Azure%20Data%20Engineer&descAlignY=58" alt="Divyansh Sharma - Aspiring Azure Data Engineer" />
 
 [![Typing intro](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=900&color=6C63FF&center=true&vCenter=true&width=640&lines=Third-year+B.Tech+CSE+%40+LPU;Python+%7C+Java+%7C+SQL+%7C+FastAPI;Building+on+Azure;Exploring+data+engineering+and+analytics)](https://github.com/unfazed-07)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/divyansh-sharma-5546b3223/)
 [![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/unfazed007)
-[![TakeUforward](https://img.shields.io/badge/TakeUforward-E8590C?style=for-the-badge&logoColor=white)](https://takeuforward.org/profile/unfazed_07)
+[![takeUforward](https://img.shields.io/badge/takeUforward-E8590C?style=for-the-badge&logoColor=white)](https://takeuforward.org/profile/unfazed_07)
 [![byteXL](https://img.shields.io/badge/byteXL-1E88E5?style=for-the-badge&logoColor=white)](https://app.bytexl.ai/@divyansh_sharma_2007)
 
 </div>
 
-## 👋 About me
+## About
 
-I'm a third-year B.Tech Computer Science student at Lovely Professional University, building my skills in data engineering and analytics. I enjoy working with Python, SQL, and cloud tools, and I'm currently learning more about the Azure data platform.
+Third-year B.Tech Computer Science student at **Lovely Professional University**, focused on building a strong foundation in **data engineering, analytics, Python, SQL, and Azure**.
 
-- 🎓 B.Tech CSE at Lovely Professional University
-- ☁️ Exploring Azure data engineering
-- 📚 Learning PySpark, Azure Data Factory, and Databricks
-- 🇩🇪 Studying German
+<table>
+  <tr>
+    <td><b>Now learning</b></td>
+    <td>PySpark, Azure Data Factory, Azure Databricks</td>
+  </tr>
+  <tr>
+    <td><b>Exploring</b></td>
+    <td>Cloud data pipelines and analytics workflows</td>
+  </tr>
+  <tr>
+    <td><b>Also studying</b></td>
+    <td>German</td>
+  </tr>
+</table>
 
-## 🧰 Tech stack
+## Tech stack
 
 <div align="center">
 
 ![Languages and tools](https://skillicons.dev/icons?i=python,java,c,cpp,fastapi,postgres,azure,git,github,vscode&perline=10)
 
+</div>
+
+<div align="center">
+
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=seaborn&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
@@ -37,51 +51,48 @@ I'm a third-year B.Tech Computer Science student at Lovely Professional Universi
 
 </div>
 
-## 🏆 Microsoft certifications
+## Certifications
 
 <div align="center">
 
-![AZ-900 Azure Fundamentals](https://img.shields.io/badge/AZ--900%20Azure%20Fundamentals-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![AI-900 Azure AI Fundamentals](https://img.shields.io/badge/AI--900%20Azure%20AI%20Fundamentals-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![DP-900 Azure Data Fundamentals](https://img.shields.io/badge/DP--900%20Azure%20Data%20Fundamentals-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![AZ-900 Azure Fundamentals](https://img.shields.io/badge/AZ--900_Azure_Fundamentals-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![AI-900 Azure AI Fundamentals](https://img.shields.io/badge/AI--900_Azure_AI_Fundamentals-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![DP-900 Azure Data Fundamentals](https://img.shields.io/badge/DP--900_Azure_Data_Fundamentals-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 
 </div>
 
-## 🧩 Coding profiles
+## Coding profiles
 
 <div align="center">
 
-![Combined coding activity heatmap](https://raw.githubusercontent.com/unfazed-07/unfazed-07/output/combined-coding-v2.svg)
+![Combined coding activity](https://raw.githubusercontent.com/unfazed-07/unfazed-07/output/combined-coding-v2.svg)
 
 </div>
 
-The combined totals include TUF, LeetCode, and GeeksforGeeks. Difficulty breakdowns use each platform's reported levels; any solves without a difficulty label are shown as unclassified. A problem solved on more than one platform is counted once per platform.
+The combined view includes **takeUforward, LeetCode, and GeeksforGeeks**. Platforms may report difficulty levels differently, so equivalent difficulty bands are grouped and solves not labeled by a platform are shown as unclassified.
 
-<div align="center">
+<details>
+  <summary><b>View individual coding cards</b></summary>
 
-<table>
-<tr>
-<td align="center">
-<a href="https://takeuforward.org/profile/unfazed_07">
-<img src="https://raw.githubusercontent.com/unfazed-07/unfazed-07/output/tuf.svg" alt="takeUforward stats" />
-</a>
-</td>
-<td align="center">
-<a href="https://leetcode.com/u/unfazed-07/">
-<img src="https://raw.githubusercontent.com/unfazed-07/unfazed-07/output/leetcode.svg" alt="LeetCode stats" />
-</a>
-</td>
-<td align="center">
-<a href="https://www.geeksforgeeks.org/user/unfazed007/">
-<img src="https://gfgstatscard.vercel.app/unfazed007" alt="GeeksforGeeks stats" />
-</a>
-</td>
-</tr>
-</table>
+  <div align="center">
 
-</div>
+  <a href="https://takeuforward.org/profile/unfazed_07">
+    <img src="https://raw.githubusercontent.com/unfazed-07/unfazed-07/output/tuf.svg" alt="takeUforward stats" />
+  </a>
+  <br />
+  <a href="https://leetcode.com/u/unfazed-07/">
+    <img src="https://raw.githubusercontent.com/unfazed-07/unfazed-07/output/leetcode.svg" alt="LeetCode stats" />
+  </a>
+  <br />
+  <a href="https://www.geeksforgeeks.org/user/unfazed007/">
+    <img src="https://gfgstatscard.vercel.app/unfazed007" alt="GeeksforGeeks stats" />
+  </a>
 
-## 📊 GitHub activity
+  </div>
+
+</details>
+
+## GitHub activity
 
 <div align="center">
 
@@ -94,14 +105,18 @@ The combined totals include TUF, LeetCode, and GeeksforGeeks. Difficulty breakdo
 
 </div>
 
-## 📚 Courses
+<details>
+  <summary><b>Courses completed</b></summary>
 
-- Applied Data Science with Python, University of Michigan
-- Python for Everybody and Python 3 Programming, University of Michigan
-- Learn SQL Basics for Data Science, UC Davis
+- Applied Data Science with Python — University of Michigan
+- Python for Everybody — University of Michigan
+- Python 3 Programming — University of Michigan
+- Learn SQL Basics for Data Science — UC Davis
+
+</details>
 
 <div align="center">
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,100:00C9FF&height=120&section=footer)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,100:00C9FF&height=120&section=footer" alt="Footer" />
 
 </div>
